@@ -1,6 +1,6 @@
 {
   "blocked": [],
-  "cash": "7497.52",
+  "cash": "200409.30",
   "dividend_tax": "85.26",
   "entitlements": [
     {
@@ -269,12 +269,23 @@
       "recorded_at": "2026-11-27T16:47:48.115409+08:00",
       "return_pct": "0.6807800",
       "stale_marks": []
+    },
+    {
+      "cash": "200409.30",
+      "date": "2026-11-30",
+      "dividend_receivable": "341.04",
+      "market_value": "0.00",
+      "nav": "200750.34",
+      "positions": 0,
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "return_pct": "0.3751700",
+      "stale_marks": []
     }
   ],
   "events": [
     "CA:sh601998:2026-11-20:2026-11-19"
   ],
-  "last_completed_close": "2026-11-27",
+  "last_completed_close": "2026-11-30",
   "mode": "PAPER",
   "orders": [
     {
@@ -786,6 +797,176 @@
       "symbol": "sh601988",
       "transfer": "0.20",
       "value": "19880.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601158",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "重庆水务",
+      "price": "4.07",
+      "qty": 4900,
+      "realized_pnl": "-110.39",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.99",
+      "symbol": "sh601158",
+      "transfer": "0.20",
+      "value": "19943.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601288",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "农业银行",
+      "price": "7.69",
+      "qty": 2600,
+      "realized_pnl": "455.60",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "2.00",
+      "symbol": "sh601288",
+      "transfer": "0.20",
+      "value": "19994.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601398",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "工商银行",
+      "price": "9.00",
+      "qty": 2200,
+      "realized_pnl": "449.63",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.98",
+      "symbol": "sh601398",
+      "transfer": "0.20",
+      "value": "19800.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601628",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "中国人寿",
+      "price": "38.30",
+      "qty": 500,
+      "realized_pnl": "1937.72",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.92",
+      "symbol": "sh601628",
+      "transfer": "0.19",
+      "value": "19150.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601728",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "中国电信",
+      "price": "6.85",
+      "qty": 2800,
+      "realized_pnl": "-600.31",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.92",
+      "symbol": "sh601728",
+      "transfer": "0.19",
+      "value": "19180.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601857",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "中国石油",
+      "price": "12.43",
+      "qty": 1400,
+      "realized_pnl": "-1804.10",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.74",
+      "symbol": "sh601857",
+      "transfer": "0.17",
+      "value": "17402.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601988",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "中国银行",
+      "price": "7.29",
+      "qty": 2800,
+      "realized_pnl": "519.56",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "2.04",
+      "symbol": "sh601988",
+      "transfer": "0.20",
+      "value": "20412.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh601998",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "中信银行",
+      "price": "9.38",
+      "qty": 2100,
+      "realized_pnl": "286.67",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.97",
+      "symbol": "sh601998",
+      "transfer": "0.20",
+      "value": "19698.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sh603235",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "天新药业",
+      "price": "22.43",
+      "qty": 800,
+      "realized_pnl": "-1804.17",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.79",
+      "symbol": "sh603235",
+      "transfer": "0.18",
+      "value": "17944.00"
+    },
+    {
+      "commission": "5.00",
+      "date": "2026-11-30",
+      "execution_time": "15:00:00",
+      "id": "2026-11-30:SELL:sz001289",
+      "mode": "PAPER_CLOSE_PRICE_MODEL",
+      "name": "龙源电力",
+      "price": "13.90",
+      "qty": 1400,
+      "realized_pnl": "-670.34",
+      "recorded_at": "2026-11-30T17:16:15.551782+08:00",
+      "side": "SELL",
+      "stamp": "1.95",
+      "symbol": "sz001289",
+      "transfer": "0.19",
+      "value": "19460.00"
     }
   ],
   "pending_sells": [],
@@ -835,101 +1016,12 @@
     "2026-11-26:open",
     "2026-11-26:close",
     "2026-11-27:open",
-    "2026-11-27:close"
+    "2026-11-27:close",
+    "2026-11-30:open",
+    "2026-11-30:close"
   ],
-  "positions": {
-    "sh601158": {
-      "cost": "20046.20",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "4.13",
-      "locks": [],
-      "name": "重庆水务",
-      "qty": 4900
-    },
-    "sh601288": {
-      "cost": "19531.20",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "7.86",
-      "locks": [],
-      "name": "农业银行",
-      "qty": 2600
-    },
-    "sh601398": {
-      "cost": "19343.19",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "9.10",
-      "locks": [],
-      "name": "工商银行",
-      "qty": 2200
-    },
-    "sh601628": {
-      "cost": "17205.17",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "35.90",
-      "locks": [],
-      "name": "中国人寿",
-      "qty": 500
-    },
-    "sh601728": {
-      "cost": "19773.20",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "7.01",
-      "locks": [],
-      "name": "中国电信",
-      "qty": 2800
-    },
-    "sh601857": {
-      "cost": "19199.19",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "12.51",
-      "locks": [],
-      "name": "中国石油",
-      "qty": 1400
-    },
-    "sh601988": {
-      "cost": "19885.20",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "7.33",
-      "locks": [],
-      "name": "中国银行",
-      "qty": 2800
-    },
-    "sh601998": {
-      "cost": "19745.20",
-      "dividends": "341.04",
-      "entry_date": "2026-11-02",
-      "last_price": "9.50",
-      "locks": [],
-      "name": "中信银行",
-      "qty": 2100
-    },
-    "sh603235": {
-      "cost": "19741.20",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "22.36",
-      "locks": [],
-      "name": "天新药业",
-      "qty": 800
-    },
-    "sz001289": {
-      "cost": "20123.20",
-      "dividends": "0.00",
-      "entry_date": "2026-11-02",
-      "last_price": "13.84",
-      "locks": [],
-      "name": "龙源电力",
-      "qty": 1400
-    }
-  },
-  "realized_pnl": "2090.47",
+  "positions": {},
+  "realized_pnl": "750.34",
   "receivables": [
     {
       "amount": "341.04",
