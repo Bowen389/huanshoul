@@ -1,8 +1,8 @@
 {
   "broker_orders_sent": 0,
   "mode": "PAPER",
-  "phase": "close",
+  "phase": "open",
   "status": "OK",
-  "updated_at": "2026-12-01T18:03:24.897056+08:00",
-  "warning": "初始预热缺失3只；当日未更新/隔离0只；有效报价覆盖100.00%。"
+  "updated_at": "2026-12-02T14:33:34.846951+08:00",
+  "warning": ""
 }
