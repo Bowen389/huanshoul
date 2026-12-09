@@ -346,12 +346,23 @@
       "recorded_at": "2026-12-08T17:49:06.763241+08:00",
       "return_pct": "0.05919500",
       "stale_marks": []
+    },
+    {
+      "cash": "6150.35",
+      "date": "2026-12-09",
+      "dividend_receivable": "341.04",
+      "market_value": "192773.00",
+      "nav": "199264.39",
+      "positions": 10,
+      "recorded_at": "2026-12-09T17:37:01.371387+08:00",
+      "return_pct": "-0.36780500",
+      "stale_marks": []
     }
   ],
   "events": [
     "CA:sh601998:2026-11-20:2026-11-19"
   ],
-  "last_completed_close": "2026-12-08",
+  "last_completed_close": "2026-12-09",
   "mode": "PAPER",
   "orders": [
     {
@@ -1266,7 +1277,9 @@
     "2026-12-07:open",
     "2026-12-07:close",
     "2026-12-08:open",
-    "2026-12-08:close"
+    "2026-12-08:close",
+    "2026-12-09:open",
+    "2026-12-09:close"
   ],
   "positions": {
     "sh600236": {
@@ -1282,7 +1295,7 @@
       "cost": "19946.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "3.88",
+      "last_price": "3.85",
       "locks": [],
       "name": "苏能股份",
       "qty": 5100
@@ -1291,7 +1304,7 @@
       "cost": "19899.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "4.07",
+      "last_price": "4.05",
       "locks": [],
       "name": "重庆水务",
       "qty": 4900
@@ -1300,7 +1313,7 @@
       "cost": "19817.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "7.47",
+      "last_price": "7.39",
       "locks": [],
       "name": "农业银行",
       "qty": 2600
@@ -1309,7 +1322,7 @@
       "cost": "18705.19",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "36.07",
+      "last_price": "35.77",
       "locks": [],
       "name": "中国人寿",
       "qty": 500
@@ -1318,7 +1331,7 @@
       "cost": "19813.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "12.54",
+      "last_price": "12.82",
       "locks": [],
       "name": "中国石油",
       "qty": 1600
@@ -1327,7 +1340,7 @@
       "cost": "19364.19",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "7.14",
+      "last_price": "7.12",
       "locks": [],
       "name": "中国银行",
       "qty": 2700
@@ -1336,7 +1349,7 @@
       "cost": "19598.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "9.25",
+      "last_price": "9.20",
       "locks": [],
       "name": "中信银行",
       "qty": 2100
@@ -1345,7 +1358,7 @@
       "cost": "17965.18",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "22.71",
+      "last_price": "22.27",
       "locks": [],
       "name": "天新药业",
       "qty": 800
@@ -1354,7 +1367,7 @@
       "cost": "19465.19",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "14.16",
+      "last_price": "14.03",
       "locks": [],
       "name": "龙源电力",
       "qty": 1400
