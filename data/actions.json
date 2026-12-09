@@ -663,6 +663,16 @@
     {
       "actual_payment_date_unknown": true,
       "bonus_per_share": "0.0",
+      "cash_per_share": "0.04",
+      "ex_date": "2026-12-17",
+      "id": "sz002266:2026-12-17:2026-12-16",
+      "record_date": "2026-12-16",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sz002266"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
       "cash_per_share": "0.05",
       "ex_date": "2026-12-01",
       "id": "sz002390:2026-12-01:2026-11-30",
