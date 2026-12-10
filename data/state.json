@@ -14,6 +14,18 @@
       "record_date": "2026-11-19",
       "source": "Eastmoney RPT_SHAREBONUS_DET",
       "symbol": "sh601998"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "applied": false,
+      "bonus_per_share": "0.0",
+      "cash_per_share": "0.119",
+      "ex_date": "2026-12-11",
+      "id": "sh601988:2026-12-11:2026-12-10",
+      "qty": 2700,
+      "record_date": "2026-12-10",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sh601988"
     }
   ],
   "equity": [
@@ -357,12 +369,23 @@
       "recorded_at": "2026-12-09T17:37:01.371387+08:00",
       "return_pct": "-0.36780500",
       "stale_marks": []
+    },
+    {
+      "cash": "6150.35",
+      "date": "2026-12-10",
+      "dividend_receivable": "341.04",
+      "market_value": "192365.00",
+      "nav": "198856.39",
+      "positions": 10,
+      "recorded_at": "2026-12-10T20:56:38.589768+08:00",
+      "return_pct": "-0.57180500",
+      "stale_marks": []
     }
   ],
   "events": [
     "CA:sh601998:2026-11-20:2026-11-19"
   ],
-  "last_completed_close": "2026-12-09",
+  "last_completed_close": "2026-12-10",
   "mode": "PAPER",
   "orders": [
     {
@@ -1280,14 +1303,15 @@
     "2026-12-08:close",
     "2026-12-09:open",
     "2026-12-09:close",
-    "2026-12-10:open"
+    "2026-12-10:open",
+    "2026-12-10:close"
   ],
   "positions": {
     "sh600236": {
       "cost": "19685.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "9.84",
+      "last_price": "9.83",
       "locks": [],
       "name": "桂冠电力",
       "qty": 2000
@@ -1296,7 +1320,7 @@
       "cost": "19946.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "3.85",
+      "last_price": "3.88",
       "locks": [],
       "name": "苏能股份",
       "qty": 5100
@@ -1305,7 +1329,7 @@
       "cost": "19899.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "4.05",
+      "last_price": "4.03",
       "locks": [],
       "name": "重庆水务",
       "qty": 4900
@@ -1314,7 +1338,7 @@
       "cost": "19817.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "7.39",
+      "last_price": "7.46",
       "locks": [],
       "name": "农业银行",
       "qty": 2600
@@ -1323,7 +1347,7 @@
       "cost": "18705.19",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "35.77",
+      "last_price": "35.76",
       "locks": [],
       "name": "中国人寿",
       "qty": 500
@@ -1332,7 +1356,7 @@
       "cost": "19813.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "12.82",
+      "last_price": "12.18",
       "locks": [],
       "name": "中国石油",
       "qty": 1600
@@ -1341,7 +1365,7 @@
       "cost": "19364.19",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "7.12",
+      "last_price": "7.16",
       "locks": [],
       "name": "中国银行",
       "qty": 2700
@@ -1350,7 +1374,7 @@
       "cost": "19598.20",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "9.20",
+      "last_price": "9.24",
       "locks": [],
       "name": "中信银行",
       "qty": 2100
@@ -1359,7 +1383,7 @@
       "cost": "17965.18",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "22.27",
+      "last_price": "22.50",
       "locks": [],
       "name": "天新药业",
       "qty": 800
@@ -1368,7 +1392,7 @@
       "cost": "19465.19",
       "dividends": "0.00",
       "entry_date": "2026-12-01",
-      "last_price": "14.03",
+      "last_price": "14.05",
       "locks": [],
       "name": "龙源电力",
       "qty": 1400

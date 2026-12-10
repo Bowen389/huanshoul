@@ -23,6 +23,16 @@
     {
       "actual_payment_date_unknown": true,
       "bonus_per_share": "0.0",
+      "cash_per_share": "1.3",
+      "ex_date": "2026-12-18",
+      "id": "sh600132:2026-12-18:2026-12-17",
+      "record_date": "2026-12-17",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sh600132"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
       "cash_per_share": "0.022",
       "ex_date": "2026-12-17",
       "id": "sh600372:2026-12-17:2026-12-16",
@@ -383,6 +393,16 @@
     {
       "actual_payment_date_unknown": true,
       "bonus_per_share": "0.0",
+      "cash_per_share": "0.2",
+      "ex_date": "2026-12-17",
+      "id": "sh603325:2026-12-17:2026-12-16",
+      "record_date": "2026-12-16",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sh603325"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
       "cash_per_share": "0.1",
       "ex_date": "2026-12-07",
       "id": "sh603350:2026-12-07:2026-12-04",
@@ -573,6 +593,16 @@
     {
       "actual_payment_date_unknown": true,
       "bonus_per_share": "0.0",
+      "cash_per_share": "0.036",
+      "ex_date": "2026-12-18",
+      "id": "sz000837:2026-12-18:2026-12-17",
+      "record_date": "2026-12-17",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sz000837"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
       "cash_per_share": "0.05",
       "ex_date": "2026-12-07",
       "id": "sz000887:2026-12-07:2026-12-04",
@@ -619,6 +649,16 @@
       "record_date": "2026-11-30",
       "source": "Eastmoney RPT_SHAREBONUS_DET",
       "symbol": "sz001309"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
+      "cash_per_share": "0.15",
+      "ex_date": "2026-12-18",
+      "id": "sz001378:2026-12-18:2026-12-17",
+      "record_date": "2026-12-17",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sz001378"
     },
     {
       "actual_payment_date_unknown": true,
@@ -769,6 +809,16 @@
       "record_date": "2026-12-08",
       "source": "Eastmoney RPT_SHAREBONUS_DET",
       "symbol": "sz002886"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
+      "cash_per_share": "0.077",
+      "ex_date": "2026-12-18",
+      "id": "sz002939:2026-12-18:2026-12-17",
+      "record_date": "2026-12-17",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sz002939"
     },
     {
       "actual_payment_date_unknown": true,
@@ -993,6 +1043,16 @@
     {
       "actual_payment_date_unknown": true,
       "bonus_per_share": "0.0",
+      "cash_per_share": "0.25",
+      "ex_date": "2026-12-18",
+      "id": "sz301551:2026-12-18:2026-12-17",
+      "record_date": "2026-12-17",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sz301551"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
       "cash_per_share": "1.0",
       "ex_date": "2026-12-02",
       "id": "sz301688:2026-12-02:2026-12-01",
@@ -1043,6 +1103,16 @@
     {
       "actual_payment_date_unknown": true,
       "bonus_per_share": "0.0",
+      "cash_per_share": "0.0281867",
+      "ex_date": "2026-12-18",
+      "id": "sz920122:2026-12-18:2026-12-17",
+      "record_date": "2026-12-17",
+      "source": "Eastmoney RPT_SHAREBONUS_DET",
+      "symbol": "sz920122"
+    },
+    {
+      "actual_payment_date_unknown": true,
+      "bonus_per_share": "0.0",
       "cash_per_share": "0.35",
       "ex_date": "2026-12-10",
       "id": "sz920138:2026-12-10:2026-12-09",
@@ -1081,5 +1151,5 @@
       "symbol": "sz920269"
     }
   ],
-  "fetched_on": "2026-12-09"
+  "fetched_on": "2026-12-10"
 }
