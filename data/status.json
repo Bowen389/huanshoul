@@ -1,8 +1,7 @@
 {
   "broker_orders_sent": 0,
+  "error": "公司行动到账日超过交易日历覆盖，需先更新日历",
   "mode": "PAPER",
-  "phase": "close",
-  "status": "OK",
-  "updated_at": "2026-12-10T23:50:52.722918+08:00",
-  "warning": "初始预热缺失3只；当日未更新/隔离0只；有效报价覆盖100.00%。"
+  "status": "ERROR",
+  "updated_at": "2026-12-11T10:21:00.071891+08:00"
 }
