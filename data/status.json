@@ -1,7 +1,7 @@
 {
   "broker_orders_sent": 0,
-  "error": "持仓出现未知除权/行情不连续：sh600925",
+  "error": "交易日历过期",
   "mode": "PAPER",
   "status": "ERROR",
-  "updated_at": "2026-12-31T16:27:11.822661+08:00"
+  "updated_at": "2027-01-01T00:58:34.909204+08:00"
 }
